@@ -6,6 +6,14 @@ An end-to-end warehouse operations analysis designed to evaluate operational per
 
 This portfolio project combines my professional background in logistics and operations supervision with my developing data analytics skills.
 
+## Management Dashboard
+
+![Warehouse Management Dashboard](Screenshot%202026-12-16%20171525.png)
+
+## Business Insights & Recommendations
+
+![Business Insights](Screenshot%202026-12-16%20171448.png)
+
 ## Business Objective
 
 Evaluate revenue, order fulfillment, delivery performance, inventory replenishment, and customer satisfaction across four warehouse locations.
