@@ -105,4 +105,6 @@ Evaluate revenue, order fulfillment, delivery performance, inventory replenishme
 
 ## About This Project
 
-This project demonstrates my ability to translate
+This project demonstrates my ability to translate operational data into meaningful business insights while applying my previous logistics and supervisory experience.
+
+It is part of my professional development toward an Operations Analyst role, with continued development in SQL and data analytics.
